@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#180f1d">
+  <meta name="description" content="A little universe made with love for Meryem.">
+  <title>For Meryem ♡</title>
+  <style>
+    :root{--bg:#160f1b;--panel:#211725;--pink:#f3a8c4;--rose:#d979a2;--cream:#fff4ed;--muted:#cbb8c5;--line:#ffffff19}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#583044 0,transparent 46%),var(--bg);color:var(--cream);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+    button{font:inherit}.wrap{width:min(920px,calc(100% - 34px));margin:auto}.eyebrow{font:600 .68rem/1.4 Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--pink)}
+    .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:70px 0 55px;position:relative;isolation:isolate}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid #f3a8c422;border-radius:50%;width:min(80vw,600px);aspect-ratio:1;z-index:-1;animation:pulse 7s ease-in-out infinite}
+    .hero:after{width:min(94vw,730px);animation-delay:-3.5s}
+    @keyframes pulse{50%{transform:scale(1.04);opacity:.35}}
+    .tiny{font-size:1.2rem;color:var(--pink);letter-spacing:.7rem;margin-bottom:24px}.hero h1{font-size:clamp(3.4rem,13vw,7.8rem);font-weight:400;line-height:.9;letter-spacing:-.065em;margin:18px 0 20px}.hero h1 span{color:var(--pink);font-style:italic}
+    .subtitle{font:300 1rem/1.7 Arial,sans-serif;color:var(--muted);max-width:440px;margin:0 auto 32px}
+    .btn{border:1px solid #f3a8c477;background:linear-gradient(135deg,#f3a8c4,#c86c98);color:#281421;border-radius:99px;padding:14px 24px;font:700 .78rem Arial,sans-serif;letter-spacing:.08em;cursor:pointer;box-shadow:0 8px 30px #e68ab333;transition:transform .2s,filter .2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.ghost{background:transparent;color:var(--cream);box-shadow:none;border-color:#ffffff38}
+    .scroll{position:absolute;bottom:24px;font: .65rem Arial,sans-serif;letter-spacing:.2em;color:#cbb8c588}
+    section{padding:82px 0;scroll-margin-top:30px}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font-size:clamp(2.1rem,8vw,3.7rem);font-weight:400;margin:10px 0}.section-head p{font: .9rem/1.7 Arial,sans-serif;color:var(--muted);margin:0}
+    .letter{max-width:690px;margin:auto;background:linear-gradient(145deg,#ffffff0b,#ffffff04);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,6vw,48px);box-shadow:0 22px 80px #0003;position:relative}
+    .letter:before{content:"♡";position:absolute;right:25px;top:14px;color:#f3a8c433;font-size:2rem}.letter p{font-size:1.12rem;line-height:1.95;color:#f5e6ed}.letter .salute{font-size:1.5rem;color:var(--pink);font-style:italic}.signature{color:var(--pink);font-style:italic;font-size:1.5rem;margin-top:26px}
+    .timeline{max-width:680px;margin:auto;position:relative}.timeline:before{content:"";position:absolute;left:12px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--pink),transparent)}
+    .memory{position:relative;padding:0 0 30px 42px}.memory:before{content:"";position:absolute;left:7px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--pink);box-shadow:0 0 18px #f3a8c4aa}
+    .memory .date{font:600 .65rem Arial,sans-serif;letter-spacing:.17em;color:var(--pink);text-transform:uppercase}.memory h3{font-size:1.45rem;font-weight:400;margin:7px 0}.memory p{font: .9rem/1.7 Arial,sans-serif;color:var(--muted);margin:0}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.photo{aspect-ratio:4/5;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:linear-gradient(145deg,#563044,#251a2b);position:relative;display:grid;place-items:center;text-align:center;color:#f4c7d8}
+    .photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo .placeholder{padding:14px;font: .75rem/1.5 Arial,sans-serif;z-index:1}.photo .placeholder b{display:block;font:italic 1.5rem Georgia;margin-bottom:8px}
+    .music-card{max-width:550px;margin:auto;text-align:center;border:1px solid var(--line);border-radius:22px;padding:30px 22px;background:linear-gradient(145deg,#ffffff0c,#ffffff04)}
+    .vinyl{width:130px;aspect-ratio:1;border-radius:50%;margin:0 auto 22px;background:repeating-radial-gradient(circle,#1c1720 0 3px,#312431 4px 5px);display:grid;place-items:center;box-shadow:0 12px 35px #0005;animation:spin 9s linear infinite;animation-play-state:paused}
+    .vinyl.playing{animation-play-state:running}@keyframes spin{to{transform:rotate(360deg)}}.vinyl span{width:42px;aspect-ratio:1;border-radius:50%;background:var(--pink);display:grid;place-items:center;color:#351b2b;font-size:1rem}
+    .music-card h3{font-size:1.6rem;font-weight:400;margin:0 0 7px}.music-card p{font: .8rem/1.6 Arial,sans-serif;color:var(--muted)}
+    audio{width:100%;margin-top:15px;accent-color:var(--pink)}.music-note{font: .72rem/1.6 Arial,sans-serif;color:#cbb8c5a8;margin-top:12px}
+    footer{text-align:center;padding:35px 0 55px;color:#cbb8c588;font: .7rem Arial,sans-serif;letter-spacing:.12em}
+    .topnav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:5;display:flex;gap:5px;padding:6px;background:#1b121dcc;border:1px solid var(--line);border-radius:99px;backdrop-filter:blur(14px);opacity:0;pointer-events:none;transition:opacity .4s}
+    .topnav.show{opacity:1;pointer-events:auto}.topnav a{color:#f5dce7;text-decoration:none;font: .65rem Arial,sans-serif;padding:9px 11px;border-radius:99px}.topnav a:hover{background:#ffffff16}
+    .overlay{position:fixed;inset:0;background:#100b13f5;z-index:10;display:grid;place-items:center;padding:22px;transition:opacity .7s,visibility .7s}.overlay.hidden{opacity:0;visibility:hidden;pointer-events:none}
+    .envelope{text-align:center;max-width:430px}.envelope-icon{font-size:5rem;filter:drop-shadow(0 10px 25px #e98db655);animation:float 2.5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-9px)}}
+    .envelope h2{font-size:2.4rem;font-weight:400;margin:10px 0}.envelope p{font: .9rem/1.7 Arial,sans-serif;color:var(--muted);margin:0 0 25px}
+    .heart{position:fixed;bottom:-30px;z-index:0;pointer-events:none;color:#f3a8c4;animation:rise 7s linear forwards;opacity:.6}@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+    @media(min-width:650px){.gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.photo:nth-child(even){transform:translateY(22px)}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <nav class="topnav" id="topnav" aria-label="Page navigation">
+    <a href="#letter">Letter</a><a href="#memories">Memories</a><a href="#music">Music</a><a href="#gallery">Photos</a>
+  </nav>
+
+  <div class="overlay" id="intro">
+    <div class="envelope">
+      <div class="eyebrow">A little something, just for you</div>
+      <div class="envelope-icon">💌</div>
+      <h2>For Meryem</h2>
+      <p>Ma 3andich chi cadeau kbir… but I made you a little place on the internet, filled with pieces of my heart.</p>
+      <button class="btn" id="openBtn">OPEN YOUR SURPRISE ♡</button>
+    </div>
+  </div>
+
+  <header class="hero" id="home">
+    <div class="wrap">
+      <div class="tiny">✦ &nbsp; ♡ &nbsp; ✦</div>
+      <div class="eyebrow">To my favourite person</div>
+      <h1>Hey, <span>Meryem.</span></h1>
+      <p class="subtitle">Out of all the places in this big world, my favourite place is wherever a little piece of you exists.</p>
+      <button class="btn ghost" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">THERE'S A LETTER FOR YOU ↓</button>
+    </div>
+    <div class="scroll">SCROLL A LITTLE &nbsp; ↓</div>
+  </header>
+
+  <main>
+    <section id="letter">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Words from my heart</div><h2>A letter for you</h2><p>Some things deserve more than a text message.</p></div>
+        <article class="letter">
+          <p class="salute">My dear Meryem,</p>
+          <p>I don't know if words will ever be enough to explain what you mean to me. But I wanted to make something that you could come back to whenever you need a reminder: you are appreciated, you are special, and you matter to me.</p>
+          <p>Kanbghi dakchi li kaykhalik nti… your smile, your little details, the way you make ordinary moments feel different. Even on the days when life gets complicated, I hope we never forget to be gentle with each other.</p>
+          <p>This little website isn't perfect, but it's made with love. And if it makes you smile even for a second, then it has done its job.</p>
+          <p>Thank you for being you. ❤️</p>
+          <div class="signature">Always, with love ♡</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="memories">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Little moments, big feelings</div><h2>Our little universe</h2><p>Every story is made of moments. Here are a few chapters.</p></div>
+        <div class="timeline">
+          <div class="memory"><div class="date">Chapter 01 · The beginning</div><h3>The day our story started</h3><p>One ordinary day became the beginning of something I never want to take for granted.</p></div>
+          <div class="memory"><div class="date">Chapter 02 · The little things</div><h3>Our random conversations</h3><p>The silly jokes, the long talks, the tiny details… somehow, they mean so much.</p></div>
+          <div class="memory"><div class="date">Chapter 03 · Right now</div><h3>Still choosing us</h3><p>Not every moment has to be perfect. What matters is the care we put into the moments we share.</p></div>
+          <div class="memory"><div class="date">To be continued…</div><h3>More memories waiting for us</h3><p>Inshallah, the best chapters are still ahead. ♡</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="music">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Press play, think of us</div><h2>Our little soundtrack</h2><p>A song can hold a thousand feelings.</p></div>
+        <div class="music-card">
+          <div class="vinyl" id="vinyl"><span>♡</span></div>
+          <h3>For you, Meryem</h3>
+          <p>One song. A thousand memories.</p>
+          <audio id="song" controls preload="metadata">
+            <source src="assets/our-song.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+          </audio>
+          <div class="music-note">Add your own MP3 as <b>assets/our-song.mp3</b> to make the music play on the published website.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Moments worth keeping</div><h2>Our memories, in pictures</h2><p>Replace these placeholders with your favourite photos together.</p></div>
+        <div class="gallery">
+          <div class="photo"><div class="placeholder"><b>01 ♡</b>Your favourite photo</div></div>
+          <div class="photo"><div class="placeholder"><b>02 ♡</b>A little adventure</div></div>
+          <div class="photo"><div class="placeholder"><b>03 ♡</b>A moment to remember</div></div>
+          <div class="photo"><div class="placeholder"><b>04 ♡</b>Just us</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>MADE WITH LOVE, JUST FOR MERYEM &nbsp; ♡</footer>
+
+  <script>
+    const intro = document.getElementById('intro');
+    const nav = document.getElementById('topnav');
+    document.getElementById('openBtn').addEventListener('click', () => {
+      intro.classList.add('hidden');
+      nav.classList.add('show');
+      window.scrollTo({top:0,behavior:'smooth'});
+      burstHearts();
+    });
+    const song = document.getElementById('song');
+    const vinyl = document.getElementById('vinyl');
+    song.addEventListener('play',()=>vinyl.classList.add('playing'));
+    song.addEventListener('pause',()=>vinyl.classList.remove('playing'));
+    song.addEventListener('ended',()=>vinyl.classList.remove('playing'));
+    function burstHearts(){
+      for(let i=0;i<16;i++){
+        const h=document.createElement('div');h.className='heart';h.textContent=['♡','♥','✦'][i%3];
+        h.style.left=Math.random()*100+'vw';h.style.animationDelay=(Math.random()*2)+'s';
+        h.style.fontSize=(12+Math.random()*18)+'px';document.body.appendChild(h);
+        setTimeout(()=>h.remove(),9500);
+      }
+    }
+  </script>
+</body>
+</html>
